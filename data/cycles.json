@@ -87,11 +87,11 @@
          "acc": "Aksesori: 2 set per latihan, beban sama, berhenti 3–4 rep sebelum gagal.",
          "skip": ["Sabtu"],
          "loads": {
-          "squat-heavy": {"kg": 57.5, "sets": "3×5"},
-          "bench-heavy": {"kg": 52.5, "sets": "3×3"},
-          "dead-heavy": {"kg": 77.5, "sets": "2×3"},
-          "squat-light": {"kg": 47.5, "sets": "2×6"},
-          "bench-volume": {"kg": 47.5, "sets": "2×8"}
+          "squat-heavy": {"kg": 57.5, "sets": "3×5", "result": "ok"},
+          "bench-heavy": {"kg": 52.5, "sets": "3×3", "result": "ok"},
+          "dead-heavy": {"kg": 77.5, "sets": "2×3", "result": "3,4"},
+          "squat-light": {"kg": 47.5, "sets": "2×6", "result": "ok"},
+          "bench-volume": {"kg": 47.5, "sets": "2×8", "result": "ok"}
         }}
       ],
       "loads": {
