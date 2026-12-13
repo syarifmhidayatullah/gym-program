@@ -144,18 +144,18 @@
           "bench-volume": {"kg": 60, "result": "8,8,8,8"}
         }},
         {"type": "build", "loads": {
-          "squat-heavy": {"kg": 72.5, "sets": "5×5"},
-          "bench-heavy": {"kg": 70, "sets": "5×4", "note": "ulang: minggu 11 set 5 cuma 3 rep"},
-          "dead-heavy": {"kg": 102.5},
-          "squat-light": {"kg": 62.5},
-          "bench-volume": {"kg": 62.5, "note": "naik: minggu 11 4×8 tuntas"}
+          "squat-heavy": {"kg": 72.5, "sets": "5×5", "result": "ok"},
+          "bench-heavy": {"kg": 70, "sets": "5×4", "note": "ulang: minggu 11 set 5 cuma 3 rep", "result": "ok"},
+          "dead-heavy": {"kg": 102.5, "result": "ok"},
+          "squat-light": {"kg": 62.5, "result": "ok"},
+          "bench-volume": {"kg": 62.5, "note": "naik: minggu 11 4×8 tuntas", "result": "8,8,7,7"}
         }},
         {"type": "build", "loads": {
           "squat-heavy": {"kg": 75, "sets": "5×4"},
           "bench-heavy": {"kg": 70, "sets": "5×5"},
           "dead-heavy": {"kg": 105},
           "squat-light": {"kg": 65},
-          "bench-volume": {"kg": 62.5, "note": "naik 2,5 kg hanya setelah 4×8"}
+          "bench-volume": {"kg": 62.5, "note": "tahan: minggu 12 8,8,7,7"}
         }},
         {"type": "build", "loads": {
           "squat-heavy": {"kg": 77.5, "sets": "5×3"},
@@ -167,11 +167,11 @@
         {"type": "deload", "note": "Beban deload dihitung dari log minggu 14."}
       ],
       "loads": {
-        "sen-rdl": {"load": "70 kg", "target": "3×8"},
+        "sen-rdl": {"load": "72,5 kg", "target": "3×8"},
         "sen-legpress": {"as": "Hack Squat", "load": "45 kg (tahan)", "target": "3×10 dulu"},
         "sen-legcurl": {"load": "77 kg (tahan)", "target": "3×12 dulu"},
         "sen-calf": {"load": "40 kg (tahan)", "target": "4×15 dulu"},
-        "sen-abd": {"load": "pin berikutnya di atas 70 kg (boleh di Sabtu)", "target": "3×15"},
+        "sen-abd": {"load": "77 kg (tahan, boleh di Sabtu)", "target": "3×15 dulu"},
         "sen-add": {"load": "36 kg (tahan, boleh di Sabtu)", "target": "3×15 dulu"},
         "sel-row": {"as": "T-Bar Row", "load": "45 kg plate", "target": "4×6–8"},
         "sel-incline": {"load": "22,5 kg/tangan (tahan)", "target": "3×10 dulu"},
@@ -183,7 +183,7 @@
         "kam-legext": {"load": "63 kg (tahan)", "target": "3×15 dulu; dipotong ke 2 set kalau mepet"},
         "kam-calf": {"load": "45 kg", "target": "3×12–15"},
         "jum-ohp": {"load": "20 kg/tangan (tahan)", "target": "3×8–10; minggu 11 masih 9,8,7 → 17,5 kg 3×10–12"},
-        "jum-csrow": {"as": "Machine Row (chest-supported)", "load": "45 kg (tahan)", "target": "3×10 dulu"},
+        "jum-csrow": {"as": "Machine Row (chest-supported)", "load": "pin berikutnya di atas 45 kg", "target": "3×8–10"},
         "jum-pulldown": {"load": "50 kg (tahan)", "target": "3×12 dulu"},
         "jum-reardelt": {"load": "52 kg (tahan)", "target": "3×15 dulu"},
         "jum-curl": {"load": "12,5 kg/tangan set 1–2, set 3 turun ke 10 kg", "target": "12,5 kg 3×8 dulu; pergelangan kiri terasa → kembali 10 kg"},
@@ -199,7 +199,8 @@
         "Deadlift mundur dua langkah ke 100 kg (bukan satu): di siklus 2 jeda antar rep 25–35 detik (bar ditaruh, pegangan dilepas, berdiri, setup ulang), jadi 4×3 sebenarnya mendekati 12 single. Siklus 3 dikerjakan dengan set sungguhan (jeda 3–5 detik) dan setup baru sekaligus, jadi 100 → 107,5 kg. Minggu 14 di 107,5 kg 4×3 dengan jeda benar jadi patokan baru.",
         "Jeda antar repetisi (dari koreksi video 16 & 19 Nov): squat 1–2 napas di atas, ±3–5 detik (sebelumnya 10–12 detik). Deadlift: bar ditaruh, tangan tetap memegang bar dan badan tetap di posisi start, napas–brace–tarik slack–angkat, 3–5 detik (sebelumnya 25–35 detik). Kalau butuh napas lebih di rep terakhir: napas di lockout dengan bar di tangan, maksimal ±10 detik. Setup deadlift: setup beku 2 detik di pemanasan 80 kg ke atas dan di Sabtu; patokannya pinggul tidak naik sebelum bar bergerak. Karena siklus 2 dikerjakan dengan jeda antar rep yang lebih panjang, e1RM squat dan deadlift siklus 2 kemungkinan sedikit terlalu tinggi; awal siklus 3 bisa terasa lebih berat dari biasanya.",
         "Aturan naik/tahan mingguan tetap berlaku: set terakhir mentok → tahan; gagal dua minggu berturut-turut → turun 5–10%.",
-        "Minggu 11 (30-11): squat 70 kg 5×5, deadlift 100 kg 4×3, squat Kamis, bench volume 60 kg 4×8 tuntas. Bench 70 kg 4,4,4,4,3 → ulang 5×4 di minggu 12, tangga bench mundur satu minggu (minggu 13 70 kg 5×5, minggu 14 72,5 kg 5×3). Sabtu tidak tercatat. Upper A tanpa lateral raise, overhead triceps, dan Bayesian curl. Biceps curl 12,5 kg 9,8,5."
+        "Minggu 11 (30-11): squat 70 kg 5×5, deadlift 100 kg 4×3, squat Kamis, bench volume 60 kg 4×8 tuntas. Bench 70 kg 4,4,4,4,3 → ulang 5×4 di minggu 12, tangga bench mundur satu minggu (minggu 13 70 kg 5×5, minggu 14 72,5 kg 5×3). Sabtu tidak tercatat. Upper A tanpa lateral raise, overhead triceps, dan Bayesian curl. Biceps curl 12,5 kg 9,8,5.",
+        "Minggu 12 (07-12): squat 72,5 kg 5×5, bench 70 kg 5×4, deadlift 102,5 kg 4×3, squat Kamis 62,5 kg tuntas. Bench volume 62,5 kg 8,8,7,7 → tahan. Leg curl tidak dikerjakan. Sabtu dikerjakan, ditambah wrist curl 7,5 kg 3×20 atas inisiatif Syarif (berhenti kalau nyeri pergelangan kiri sisi kelingking muncul). Rasa per set masih belum tercatat."
       ]
     }
   ],
