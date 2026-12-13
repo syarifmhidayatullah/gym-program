@@ -3,7 +3,7 @@
   "nutrition": {"kcal": 2650, "since": "2026-10-19", "protein": "140–150 g", "fat": "70–80 g", "carbs": "±350–370 g", "maintenance": 2400},
   "phase": {"name": "Lean bulk", "start": "2026-09-19", "months": 4, "target_weight": 71},
   "waist_brake": 86,
-  "next_scan": "2026-11-21",
+  "next_scan": "2027-01-16",
   "scans": [
     {"date": "2026-09-17", "cond": "Setelah gym, sudah minum air & creatine", "standard": false,
      "weight": 68.4, "lean": 55.6, "smm": 31.0, "fat": 12.8, "bf": 18.7, "waist": 82.6, "tee": 2417},
@@ -18,6 +18,9 @@
      "note": "Baru 5 hari di 2650 kkal, jadi belum bisa menilai kalori baru. Berat +0,2 kg dalam 2 minggu (≈0,1 kg/minggu, masih di bawah target). Lean −0,2 kg vs 10-10 (noise), tapi −1,3 kg vs baseline dengan arah yang konsisten; lemak torso 7,43 kg, visceral fat level 10 (dari 9). Pola ini cocok dengan asupan aktual ±2100–2200 kkal yang di bawah maintenance. Kalori tetap 2650, dinilai dari rata-rata berat pagi dan lingkar perut meteran per 2 minggu."},
     {"date": "2026-10-31", "time": "05:38", "cond": "Tidak standar: malamnya makan durian sampai kenyang, BAB pagi belum tuntas", "standard": false,
      "weight": 68.5, "lean": 54.5, "smm": 30.3, "fat": 14.0, "bf": 20.4, "waist": 84.3, "tee": 2382,
-     "note": "Berat +1,0 kg dalam 7 hari, tidak mungkin jaringan. Kenaikan lean 0,6 kg sejalan dengan total body water +0,4 kg (38,8→39,2), jadi sisa makanan, glikogen, dan air. Tidak dipakai untuk keputusan."}
+     "note": "Berat +1,0 kg dalam 7 hari, tidak mungkin jaringan. Kenaikan lean 0,6 kg sejalan dengan total body water +0,4 kg (38,8→39,2), jadi sisa makanan, glikogen, dan air. Tidak dipakai untuk keputusan."},
+    {"date": "2026-12-12", "time": "05:10", "cond": "Standar (pagi)", "standard": true,
+     "weight": 68.7, "lean": 54.5, "smm": 30.4, "fat": 14.2, "bf": 20.7, "waist": 84.6, "tee": 2382,
+     "note": "7 minggu di 2650 kkal vs scan standar 24-10: berat +1,2 kg (≈0,17 kg/minggu, sedikit di bawah target), lean +0,6 kg (baru lewat batas noise), lemak +0,6 kg, perut Evolt 84,6 cm. Separuh kenaikan lean, separuh lemak; lemak torso 7,75 kg, visceral fat level 10. Squat, bench, dan deadlift tetap naik di siklus 2–3. Kalori tetap 2650 sampai akhir bulk (±19-01-2027), tidak ditambah walaupun < 0,2 kg/minggu, karena perut sudah dekat rem 86 cm."}
   ]
 }

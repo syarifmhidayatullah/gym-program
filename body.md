@@ -31,6 +31,7 @@ Setelah bulk: cutting 8–10 minggu ke ±67–68 kg di body fat 15–16%, atau m
 - Berat naik **< 0,2 kg/minggu** → tambah ±150 kkal (½ centong nasi atau 1 pisang).
 - Berat naik **> 0,4 kg/minggu** → turunkan 150 kkal.
 - Target kenaikan **0,2–0,3 kg/minggu** (±3 kg dalam 4 bulan). Jangan menaikkan surplus untuk mempercepat; batas pertumbuhan otot itu biologis.
+- **Sisa bulk (12-12-2026 s.d. ±19-01-2027): aturan tambah kalori saat < 0,2 kg/minggu tidak dipakai.** Perut sudah dekat rem; kalori tetap 2650.
 - **Rem: lingkar perut 86 cm.** Kalau tembus sebelum bulan ke-4, hentikan surplus dan masuk maintenance.
 - **Berat naik tapi beban di gym tidak ikut naik** → yang bertambah lemak; potong 150–200 kkal.
 - **Lift utama mandek 2 minggu padahal makan cukup** → masalah pemulihan, bukan kalori. Solusinya deload, bukan menambah makan.
@@ -40,7 +41,7 @@ Setelah bulk: cutting 8–10 minggu ke ±67–68 kg di body fat 15–16%, atau m
 - **Timbang:** pagi setelah bangun, setelah ke kamar mandi, sebelum makan & minum. 3–4× seminggu, yang dibaca rata-rata mingguan (berat harian bisa goyang 0,5–1 kg).
 - **Lingkar perut:** meteran kain setinggi pusar, pagi setelah bangun. Ukuran paling bisa dipercaya karena tidak terpengaruh cairan atau creatine.
 - **Foto** tiap 2–4 minggu, kondisi yang sama.
-- **Scan Evolt:** kondisi sama seperti 19-09 (bangun tidur, sudah BAB/BAK, belum makan & minum). Berikutnya **±21 November 2026** (bulan ke-2 bulk) untuk cek apakah yang bertambah memang otot.
+- **Scan Evolt:** kondisi sama seperti 19-09 (bangun tidur, sudah BAB/BAK, belum makan & minum). Berikutnya **±16 Januari 2027** (akhir bulk) untuk menentukan cutting atau maintenance.
 - **Noise alat ±0,3–0,5 kg.** Perubahan lean mass di bawah 0,5 kg jangan dianggap berarti.
 
 ## Riwayat scan Evolt 360
