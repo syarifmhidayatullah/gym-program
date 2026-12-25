@@ -164,7 +164,7 @@
           "squat-light": {"kg": 65},
           "bench-volume": {"kg": 62.5, "note": "tahan: minggu 13 masih 8,8,7,7"}
         }},
-        {"type": "deload", "note": "Beban deload dihitung dari log minggu 14."}
+        {"type": "deload", "note": "Beban deload dihitung dari log minggu 14. Kedua lutut nyeri di atas tempurung: squat hanya sedalam rentang bebas nyeri, kalau tetap nyeri hentikan.", "acc": "Aksesori: 2 set per latihan, beban sama, berhenti 3–4 rep sebelum gagal. Leg extension dan Bulgarian split squat dilewati.", "skip": ["Sabtu"]}
       ],
       "loads": {
         "sen-rdl": {"load": "70 kg", "target": "3×8 (72,5 kg minggu 13 dapat 8,7,6; turun di minggu puncak)"},

@@ -24,6 +24,7 @@ Catatan supaya keputusan lama tidak diusulkan ulang tanpa alasan baru. Tambahkan
 
 ## Variasi latihan
 
+- **Nyeri lutut (25-12-2026): pause squat, leg extension, dan Bulgarian split squat ditahan dulu.** Kedua lutut nyeri ringan di atas tempurung saat jongkok atau bangun dari duduk, sudah beberapa minggu. Gerakan yang memicu nyeri dihentikan, disarankan periksa ke dokter/fisioterapis, dan dinilai ulang setelah deload.
 - **Leg press ↔ hack squat boleh bergantian.** Angkanya tidak sebanding, catat terpisah. Hack squat jangan sampai mentok.
 - **Barbell row ↔ T-bar row (Versi B Selasa).** Mesin T-bar di gym ini plate-loaded, berdiri, tanpa sandaran dada, jadi punggung bawah tetap menahan beban seperti barbell row; pakai saat punggung bawah terasa segar. Angka T-bar = total plate, catat terpisah. Punggung bawah masih berat dari Senin → pakai chest-supported row atau seated cable row.
 - **Chest-supported row (Upper B, juga Upper Versi A):** mesin duduk dengan bantalan dada diutamakan (setup cepat, progresi terukur, aman dibawa dekat gagal). Incline DB row (bench 30–45°, dada tetap menempel) kalau mesin penuh, mulai 15 kg/tangan. Catat versi mesin dan dumbbell terpisah.
