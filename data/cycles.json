@@ -158,13 +158,20 @@
           "bench-volume": {"kg": 62.5, "note": "tahan: minggu 12 8,8,7,7", "result": "8,8,7,7"}
         }},
         {"type": "build", "loads": {
-          "squat-heavy": {"kg": 77.5, "sets": "5×3"},
-          "bench-heavy": {"kg": 72.5, "sets": "5×3"},
-          "dead-heavy": {"kg": 107.5},
-          "squat-light": {"kg": 65},
-          "bench-volume": {"kg": 62.5, "note": "tahan: minggu 13 masih 8,8,7,7"}
+          "squat-heavy": {"kg": 77.5, "sets": "5×3", "result": "ok"},
+          "bench-heavy": {"kg": 72.5, "sets": "5×3", "result": "ok"},
+          "dead-heavy": {"kg": 107.5, "result": "ok"},
+          "squat-light": {"kg": 65, "result": "ok"},
+          "bench-volume": {"kg": 62.5, "note": "tahan: minggu 13 masih 8,8,7,7", "result": "8,8,8,7"}
         }},
-        {"type": "deload", "note": "Beban deload dihitung dari log minggu 14. Kedua lutut nyeri di atas tempurung: squat hanya sedalam rentang bebas nyeri, kalau tetap nyeri hentikan.", "acc": "Aksesori: 2 set per latihan, beban sama, berhenti 3–4 rep sebelum gagal. Leg extension dan Bulgarian split squat dilewati.", "skip": ["Sabtu"]}
+        {"type": "deload", "note": "Beban deload dihitung dari log minggu 14. Kedua lutut nyeri di atas tempurung: squat hanya sedalam rentang bebas nyeri, kalau tetap nyeri hentikan.", "acc": "Aksesori: 2 set per latihan, beban sama, berhenti 3–4 rep sebelum gagal. Leg extension dan Bulgarian split squat dilewati.", "skip": ["Sabtu"],
+         "loads": {
+          "squat-heavy": {"kg": 55, "sets": "3×5"},
+          "bench-heavy": {"kg": 52.5, "sets": "3×3"},
+          "dead-heavy": {"kg": 77.5, "sets": "2×3"},
+          "squat-light": {"kg": 45, "sets": "2×6"},
+          "bench-volume": {"kg": 47.5, "sets": "2×8"}
+        }}
       ],
       "loads": {
         "sen-rdl": {"load": "70 kg", "target": "3×8 (72,5 kg minggu 13 dapat 8,7,6; turun di minggu puncak)"},
@@ -203,13 +210,85 @@
         "Minggu 11 (30-11): squat 70 kg 5×5, deadlift 100 kg 4×3, squat Kamis, bench volume 60 kg 4×8 tuntas. Bench 70 kg 4,4,4,4,3 → ulang 5×4 di minggu 12, tangga bench mundur satu minggu (minggu 13 70 kg 5×5, minggu 14 72,5 kg 5×3). Sabtu tidak tercatat. Upper A tanpa lateral raise, overhead triceps, dan Bayesian curl. Biceps curl 12,5 kg 9,8,5.",
         "Minggu 12 (07-12): squat 72,5 kg 5×5, bench 70 kg 5×4, deadlift 102,5 kg 4×3, squat Kamis 62,5 kg tuntas. Bench volume 62,5 kg 8,8,7,7 → tahan. Leg curl tidak dikerjakan. Sabtu dikerjakan, ditambah wrist curl 7,5 kg 3×20 atas inisiatif Syarif (berhenti kalau nyeri pergelangan kiri sisi kelingking muncul). Rasa per set masih belum tercatat.",
         "Minggu 13 (14-12): semua lift utama tuntas, termasuk squat 75 kg 5×4 (skema rep menurun berhasil). Bench volume 62,5 kg 8,8,7,7 dua minggu → tahan. Beberapa aksesori turun sedikit (RDL 72,5 kg 8,7,6, hack squat 3×8, leg extension 12,12,8, pushdown 2 set). Sabtu dinaikkan sendiri: pause squat 60 kg, deadlift kecepatan 80 kg; ditambah reverse wrist curl 2,5 kg 3×20 dan shrug sampai 65 kg × 12.",
-        "20-12: pergelangan kiri sudah tidak terasa saat hammer curl 10 kg dan shrug (kata Syarif). Hammer curl Sabtu naik ke 12 kg/tangan 3×8–12. Shrug: 65 kg 3×12 set lurus (bukan piramida), lalu +5 kg setelah 3×12 tuntas; pakai strap kalau grip atau pergelangan mulai terasa. Wrist curl dan reverse wrist curl tetap ringan."
+        "20-12: pergelangan kiri sudah tidak terasa saat hammer curl 10 kg dan shrug (kata Syarif). Hammer curl Sabtu naik ke 12 kg/tangan 3×8–12. Shrug: 65 kg 3×12 set lurus (bukan piramida), lalu +5 kg setelah 3×12 tuntas; pakai strap kalau grip atau pergelangan mulai terasa. Wrist curl dan reverse wrist curl tetap ringan.",
+        "Minggu 14 (21-12): semua lift utama tuntas dengan jeda antar rep pendek: squat 77,5 kg 5×3, bench 72,5 kg 5×3, deadlift 107,5 kg 4×3 (rekor beban kerja squat dan bench). Bench volume 62,5 kg 8,8,8,7. Hack squat 45 kg 3×10 dan incline 22,5 kg 3×10 tuntas. Rasa per set tidak tercatat."
+      ]
+    },
+    {
+      "start": "2027-01-04",
+      "version": "B",
+      "weeks": [
+        {"type": "build", "loads": {
+          "squat-heavy": {"kg": 72.5, "sets": "5×5"},
+          "bench-heavy": {"kg": 72.5, "sets": "5×4"},
+          "dead-heavy": {"kg": 105},
+          "squat-light": {"kg": 65},
+          "bench-volume": {"kg": 62.5}
+        }},
+        {"type": "build", "loads": {
+          "squat-heavy": {"kg": 75, "sets": "5×4"},
+          "bench-heavy": {"kg": 72.5, "sets": "5×5"},
+          "dead-heavy": {"kg": 107.5},
+          "squat-light": {"kg": 65},
+          "bench-volume": {"kg": 62.5, "note": "65 kg kalau 4×8 minggu lalu tuntas"}
+        }},
+        {"type": "build", "loads": {
+          "squat-heavy": {"kg": 77.5, "sets": "5×3"},
+          "bench-heavy": {"kg": 75, "sets": "5×3"},
+          "dead-heavy": {"kg": 110},
+          "squat-light": {"kg": 67.5},
+          "bench-volume": {"kg": 65, "note": "naik 2,5 kg hanya setelah 4×8"}
+        }},
+        {"type": "build", "loads": {
+          "squat-heavy": {"kg": 80, "sets": "3×3", "note": "tahan 77,5 kg 5×3 kalau minggu 18 ada set mentok"},
+          "bench-heavy": {"kg": 75, "sets": "5×4"},
+          "dead-heavy": {"kg": 112.5, "note": "110 kg kalau minggu 18 set terakhir mentok"},
+          "squat-light": {"kg": 67.5},
+          "bench-volume": {"kg": 65, "note": "naik 2,5 kg hanya setelah 4×8"}
+        }},
+        {"type": "deload", "note": "Beban deload dihitung dari log minggu 19."}
+      ],
+      "loads": {
+        "sen-rdl": {"load": "72,5 kg", "target": "3×8"},
+        "sen-legpress": {"as": "Hack Squat", "load": "45 kg (tahan selama lutut belum bersih)", "target": "3×10; berhenti kalau lutut nyeri"},
+        "sen-legcurl": {"load": "77 kg (tahan)", "target": "3×12 dulu"},
+        "sen-calf": {"load": "45 kg (tahan)", "target": "4×15 dulu"},
+        "sen-abd": {"load": "77 kg (tahan, boleh di Sabtu)", "target": "3×15 dulu"},
+        "sen-add": {"load": "36 kg (tahan, boleh di Sabtu)", "target": "3×15 dulu"},
+        "sel-row": {"as": "T-Bar Row", "load": "45 kg plate (tahan)", "target": "4×8 dulu"},
+        "sel-incline": {"load": "25 kg/tangan", "target": "3×8–10"},
+        "sel-pulldown": {"as": "Pull-up", "load": "bodyweight", "target": "3×10 dulu, lalu tambah beban 2,5 kg"},
+        "sel-lateral": {"load": "8 kg/tangan (tahan)", "target": "3×15 dulu"},
+        "sel-curl": {"as": "Bayesian Cable Curl", "load": "18 kg (tahan), set lurus", "target": "3×12 dulu"},
+        "sel-ohe": {"as": "Triceps Overhead (rope)", "load": "32 kg (tahan)", "target": "3×12 dulu"},
+        "kam-bss": {"load": "ditahan (lutut)", "target": "dinilai ulang setelah lutut bebas nyeri"},
+        "kam-legext": {"load": "ditahan (lutut)", "target": "dinilai ulang setelah lutut bebas nyeri"},
+        "kam-calf": {"load": "45 kg (tahan)", "target": "3×15 dulu"},
+        "jum-ohp": {"load": "20 kg/tangan (tahan)", "target": "3×10 dulu"},
+        "jum-csrow": {"as": "Machine Row (chest-supported)", "load": "47,5 kg (tahan)", "target": "3×10 dulu"},
+        "jum-pulldown": {"load": "50 kg (tahan)", "target": "3×12 dulu"},
+        "jum-reardelt": {"load": "52 kg (tahan)", "target": "3×15 dulu"},
+        "jum-curl": {"load": "12,5 kg/tangan (tahan)", "target": "3×8 dulu"},
+        "jum-pushdown": {"load": "23 kg (tahan)", "target": "3×12 dulu"},
+        "pause-squat": {"load": "ditahan (lutut)", "target": "dinilai ulang setelah lutut bebas nyeri"},
+        "paused-bench": {"load": "57,5 kg", "target": "3×3, enteng"},
+        "sab-hammer": {"load": "12 kg/tangan (atau 12,5)", "target": "3×8–12; nyeri pergelangan kiri → kembali 10 kg"},
+        "speed-dead": {"load": "80 kg", "target": "5×2, enteng dan cepat, setup beku"}
+      },
+      "notes": [
+        "e1RM dari siklus 3 (jeda antar rep sudah benar, jadi angka ini yang dipegang): squat 72,5 × 5 / 75 × 4 / 77,5 × 3 ≈ 85 kg · bench 70 × 5 ≈ 81,5 kg · deadlift 107,5 × 3 ≈ 118 kg.",
+        "Squat: skema rep menurun dipertahankan karena siklus 3 tuntas tanpa set gagal. Mundur satu langkah dari minggu 14: 72,5 kg 5×5 → 75 kg 5×4 → 77,5 kg 5×3 → 80 kg 3×3 (minggu puncak cukup 3 set).",
+        "Bench lanjut tangga rep: 72,5 kg 5×4 → 5×5 → 75 kg 5×3 → 5×4.",
+        "Deadlift mundur satu langkah: 105 → 112,5 kg. Kalau minggu 18 (110 kg) set terakhir mentok, minggu 19 tahan 110 kg.",
+        "Lutut (25-12): pause squat, leg extension, dan Bulgarian split squat tetap ditahan sampai lutut bebas nyeri; hack squat tidak dinaikkan. Squat utama boleh selama tidak nyeri saat latihan. Nyeri saat squat, atau nyeri harian makin sering → hentikan squat dan periksa ke dokter/fisioterapis.",
+        "Aturan naik/tahan mingguan tetap berlaku: set terakhir mentok → tahan; gagal dua minggu berturut-turut → turun 5–10%."
       ]
     }
   ],
   "e1rm": [
     {"date": "2026-09-19", "S": 85, "B": 75, "D": 115, "from": "log awal: bench 60 kg 7,7,5,5 · deadlift 100 kg 4,4,3 · squat 70 kg 5×5. Sengaja sedikit konservatif."},
     {"date": "2026-10-17", "S": 85, "B": 76, "D": 112.5, "from": "log siklus 1 minggu 4: squat 72,5 × 5 · bench 65 × 5 · deadlift 102,5 × 3. Deadlift 4×3 tidak dibawa sampai mentok, jadi angka formulanya cenderung di bawah kemampuan asli."},
-    {"date": "2026-11-21", "S": 87.5, "B": 79, "D": 118, "from": "log siklus 2, squat & deadlift dengan jeda antar rep panjang (squat 10–12 dtk, deadlift 25–35 dtk), jadi angka squat dan terutama deadlift terlalu tinggi: squat 75 × 5 (minggu 9, set 3–5) · bench 67,5 × 5 (minggu 8) · deadlift 107,5 × 3 (minggu 9). Bench 70 × 3 ≈ 77 kg, jadi angka bench diambil dari minggu 8."}
+    {"date": "2026-11-21", "S": 87.5, "B": 79, "D": 118, "from": "log siklus 2, squat & deadlift dengan jeda antar rep panjang (squat 10–12 dtk, deadlift 25–35 dtk), jadi angka squat dan terutama deadlift terlalu tinggi: squat 75 × 5 (minggu 9, set 3–5) · bench 67,5 × 5 (minggu 8) · deadlift 107,5 × 3 (minggu 9). Bench 70 × 3 ≈ 77 kg, jadi angka bench diambil dari minggu 8."},
+    {"date": "2026-12-28", "S": 85, "B": 81.5, "D": 118, "from": "log siklus 3, jeda antar rep 3–5 detik: squat 72,5 × 5 (minggu 12), 75 × 4 (minggu 13), 77,5 × 3 (minggu 14) semuanya ≈ 85 kg · bench 70 × 5 (minggu 13) · deadlift 107,5 × 3 (minggu 14). Pertama kalinya angka squat dan deadlift dari set dengan jeda benar."}
   ]
 }
